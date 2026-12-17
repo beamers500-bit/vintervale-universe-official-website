@@ -1,6 +1,5 @@
 import { Users } from 'lucide-react';
 import { characters } from '@/data/characters';
-import { universes, getUniverseById } from '@/data/universes';
 import { CharacterCard } from '@/components/content/CharacterCard';
 import { SectionHeading, Ornament, EmptyState } from '@/components/ui/Decorations';
 

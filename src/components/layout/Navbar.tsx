@@ -50,7 +50,7 @@ export function Navbar() {
           <button
             onClick={() => navigate({ name: 'home' })}
             className="group flex items-center gap-3 focus:outline-none"
-            aria-label="Martin Wett — Home"
+            aria-label="The Vintervale Universe — Home"
           >
             <svg width="28" height="28" viewBox="0 0 32 32" fill="none" className="text-vintervale-400 transition-transform duration-500 group-hover:scale-110">
               <path d="M16 4 L26 10 L26 22 L16 28 L6 22 L6 10 Z" stroke="currentColor" strokeWidth="1.2" />
@@ -58,8 +58,8 @@ export function Navbar() {
               <circle cx="16" cy="16" r="1.5" fill="#0a0b0f" />
             </svg>
             <span className="hidden sm:block">
-              <span className="block font-display text-sm tracking-widest text-ink-100 uppercase">Martin Wett</span>
-              <span className="block font-sans text-[10px] tracking-widest text-gold-400/70 uppercase">Author & Creator</span>
+              <span className="block font-display text-sm tracking-widest text-ink-100 uppercase">Vintervale</span>
+              <span className="block font-sans text-[10px] tracking-widest text-gold-400/70 uppercase">The Official Universe</span>
             </span>
           </button>
 
@@ -115,8 +115,9 @@ export function Navbar() {
             </button>
           ))}
           <div className="mt-8 text-center">
-            <p className="font-sans text-xs tracking-widest text-ink-500 uppercase">Author & Creator</p>
-            <p className="font-display text-sm text-gold-400/80 mt-1">Martin Wett</p>
+            <p className="font-sans text-xs tracking-widest text-ink-500 uppercase">The Official Home of the Vintervale Universe</p>
+            <p className="font-display text-sm text-gold-400/80 mt-1">Created by Martin Wett.</p>
+            <p className="font-sans text-[10px] tracking-widest text-ink-500 uppercase mt-1">Published and maintained by Wholebook Inc.</p>
           </div>
         </div>
       </div>

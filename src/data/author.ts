@@ -11,6 +11,6 @@ He is the creator of The Vintervale Chronicles, beginning with The Princess and 
 Rather than treating Vintervale as the setting of a single book, Wett created it as a world designed to grow — with its own history, inhabitants, conflicts and stories extending far beyond the events of the first Chronicle.
 
 The Princess and Sir Flopplesworth the Third marks the beginning of that journey.`,
-  publisher: 'Wholebook Inc.',
+  publisher: undefined,
   isPlaceholder: false,
 };

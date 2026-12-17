@@ -1,4 +1,4 @@
-import { ArrowLeft, BookOpen, Calendar, Building2, Users, MapPin, Scroll, ShoppingBag, Globe } from 'lucide-react';
+import { ArrowLeft, BookOpen, Calendar, Building2, Users, MapPin, ShoppingBag, Globe } from 'lucide-react';
 import { getBookById } from '@/data/books';
 import { getCharactersByBook } from '@/data/characters';
 import { getLocationsByBook } from '@/data/world';
@@ -29,7 +29,7 @@ export function BookDetailPage({ bookId }: BookDetailPageProps) {
 
   const relatedCharacters = book.relatedCharacterIds?.map((id) => getCharactersByBook(bookId).find((c) => c.id === id)).filter(Boolean) ?? [];
   const relatedLocations = book.relatedLocationIds?.map((id) => getLocationsByBook(bookId).find((l) => l.id === id)).filter(Boolean) ?? [];
-  const statusLabel = book.status === 'published' ? 'Published' : book.status === 'forthcoming' ? 'Forthcoming' : 'In Progress';
+  const statusLabel = book.status === 'published' ? 'Available Now' : book.status === 'forthcoming' ? 'Forthcoming' : 'In Progress';
 
   return (
     <div className="pt-24">
@@ -158,11 +158,15 @@ export function BookDetailPage({ bookId }: BookDetailPageProps) {
               {/* Purchase Links */}
               {book.purchaseLinks && book.purchaseLinks.length > 0 ? (
                 <div className="mt-10">
-                  <h2 className="font-display text-lg text-gold-300 mb-4">Purchase</h2>
+                  <div className="flex items-center gap-3 mb-4">
+                    <h2 className="font-display text-lg text-gold-300">Available Now</h2>
+                    <span className="px-2 py-1 text-[10px] font-sans uppercase tracking-widest text-vintervale-300 border border-vintervale-500/30 bg-vintervale-500/5 rounded-sm">Official Release</span>
+                  </div>
+                  <p className="font-serif text-ink-400 mb-5">Purchase Book One through the official retailer link below.</p>
                   <div className="flex flex-wrap gap-3">
                     {book.purchaseLinks.map((link, i) => (
                       <a key={i} href={link.url} target="_blank" rel="noopener noreferrer" className="btn-primary">
-                        <ShoppingBag size={14} /> {link.retailer}
+                        <ShoppingBag size={14} /> Buy on {link.retailer}
                       </a>
                     ))}
                   </div>

@@ -30,7 +30,20 @@ export interface VintervaleNewsPost {
   - allows each announcement to open as a full article
 */
 
-export const newsPosts: VintervaleNewsPost[] = [];
+export const newsPosts: VintervaleNewsPost[] = [
+  {
+    id: 'official-vintervale-facebook-page-live',
+    title: 'The Official Vintervale Facebook Page Is Now Live',
+    date: '2026-12-15',
+    category: 'Official Announcement',
+    excerpt: 'Follow the official Vintervale Facebook Page for new stories, character reveals, artwork, worldbuilding and universe announcements.',
+    body: [
+      'The official Vintervale Facebook Page is now live at facebook.com/Vintervale.',
+      'Follow for new stories, character reveals, artwork, behind-the-scenes worldbuilding and official announcements from the Vintervale Universe.',
+      'The Vintervale Universe was created by Martin Wett and is published and maintained by Wholebook Inc.',
+    ],
+  },
+];
 
 export function getNewsPostById(
   id: string,

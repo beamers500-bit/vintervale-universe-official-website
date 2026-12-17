@@ -1,6 +1,6 @@
-import { BookOpen, Users, Globe, ArrowRight, Sparkles, Library } from 'lucide-react';
+import { BookOpen, Users, Globe, ArrowRight, Sparkles, Library, Mail, ShoppingBag } from 'lucide-react';
 import { navigate } from '@/router';
-import { getPublishedBooks, getBooksByUniverse } from '@/data/books';
+import { getPublishedBooks } from '@/data/books';
 import { characters } from '@/data/characters';
 import { universes } from '@/data/universes';
 import { newsPosts } from '@/data/news';
@@ -13,14 +13,13 @@ export function HomePage() {
   const publishedBooks = getPublishedBooks();
   const featuredBook = publishedBooks[0];
   const featuredUniverse = universes[0];
-  const universeBooks = featuredUniverse ? getBooksByUniverse(featuredUniverse.id) : [];
   const universeCharacters = characters.filter((c) => c.universeId === featuredUniverse?.id);
   const featuredCharacters = universeCharacters.slice(0, 4);
   const recentNews = [...newsPosts].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()).slice(0, 2);
 
   return (
     <div>
-      {/* Hero — Martin Wett as primary brand */}
+      {/* Hero — Vintervale as primary brand */}
       <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-grain">
         {/* Atmospheric background */}
         <div className="absolute inset-0">
@@ -57,26 +56,31 @@ export function HomePage() {
         <div className="relative z-10 container-wide text-center py-32">
           <div className="animate-fade-in-down">
             <Ornament className="mb-10" />
-            <p className="eyebrow mb-6">Author & Creator</p>
+            <p className="eyebrow mb-6">The Official Home of the Vintervale Universe</p>
           </div>
 
           <h1 className="animate-fade-in-up font-display text-5xl sm:text-7xl lg:text-8xl xl:text-9xl text-ink-50 text-balance leading-[1.05] text-shadow-strong" style={{ animationDelay: '0.15s' }}>
-            Martin Wett
+            Welcome to Vintervale
           </h1>
 
           <p className="animate-fade-in-up mt-8 font-serif text-lg sm:text-xl lg:text-2xl text-ink-300 max-w-2xl mx-auto leading-relaxed text-balance" style={{ animationDelay: '0.3s' }}>
-            The official literary home of Martin Wett — author and creator of fictional universes, novels, and stories.
+            Explore its chronicles, characters, visual canon, world and expanding lore.
           </p>
 
+          <div className="animate-fade-in-up mt-6 space-y-1 font-sans text-xs uppercase tracking-[0.16em] text-ink-400" style={{ animationDelay: '0.38s' }}>
+            <p>Created by Martin Wett.</p>
+            <p>Published and maintained by Wholebook Inc.</p>
+          </div>
+
           <div className="animate-fade-in-up mt-12 flex flex-col sm:flex-row items-center justify-center gap-4" style={{ animationDelay: '0.45s' }}>
-            <button onClick={() => navigate({ name: 'books' })} className="btn-primary">
+            <button onClick={() => featuredUniverse && navigate({ name: 'universe', id: featuredUniverse.id })} className="btn-primary">
+              <Globe size={16} /> Enter the Universe
+            </button>
+            <button onClick={() => featuredBook && navigate({ name: 'book', id: featuredBook.id })} className="btn-ghost">
               <BookOpen size={16} /> Discover the Books
             </button>
-            <button onClick={() => navigate({ name: 'universes' })} className="btn-ghost">
-              <Globe size={16} /> Explore the Universes
-            </button>
-            <button onClick={() => navigate({ name: 'author' })} className="btn-ghost">
-              <Users size={16} /> About the Author
+            <button onClick={() => navigate({ name: 'characters' })} className="btn-ghost">
+              <Users size={16} /> Meet the Characters
             </button>
           </div>
         </div>
@@ -95,7 +99,7 @@ export function HomePage() {
             <SectionHeading
               eyebrow="Featured Universe"
               title="The Vintervale Universe"
-              subtitle="Martin Wett's principal literary universe — a world of chronicles, characters, and lore."
+              subtitle="A growing fantasy world of chronicles, characters, lore, adventure and interconnected stories."
             />
             <div className="mt-12 max-w-md mx-auto">
               <UniverseCard universe={featuredUniverse} />
@@ -116,15 +120,20 @@ export function HomePage() {
             <SectionHeading
               eyebrow="The Vintervale Chronicles"
               title="Book One"
-              subtitle="The published book at the centre of The Vintervale Universe."
+              subtitle="The first published gateway into The Vintervale Universe."
             />
             <div className="mt-16 max-w-4xl mx-auto">
               <BookCard book={featuredBook} featured />
             </div>
-            <div className="mt-12 text-center">
+            <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4">
               <button onClick={() => navigate({ name: 'book', id: featuredBook.id })} className="btn-primary">
                 <BookOpen size={16} /> Discover the Book
               </button>
+              {featuredBook.purchaseLinks?.[0] && (
+                <a href={featuredBook.purchaseLinks[0].url} target="_blank" rel="noopener noreferrer" className="btn-ghost">
+                  <ShoppingBag size={16} /> Buy on Amazon
+                </a>
+              )}
             </div>
           </div>
         </section>
@@ -141,21 +150,21 @@ export function HomePage() {
             <UniverseTile
               icon={<BookOpen size={28} />}
               title="Books"
-              description="All books by Martin Wett — novels, chronicles, and forthcoming works."
+              description="Published and forthcoming stories from The Vintervale Universe."
               cta="Browse the Books"
               onClick={() => navigate({ name: 'books' })}
             />
             <UniverseTile
               icon={<Globe size={28} />}
               title="Universes & Series"
-              description="The fictional universes and series created by Martin Wett."
+              description="Explore the wider architecture, series and future worlds connected to the creator's work."
               cta="Explore Universes"
               onClick={() => navigate({ name: 'universes' })}
             />
             <UniverseTile
               icon={<Users size={28} />}
               title="Characters"
-              description="Characters from across Martin Wett's literary universes."
+              description="Meet the characters who bring The Vintervale Universe to life."
               cta="Meet the Cast"
               onClick={() => navigate({ name: 'characters' })}
             />
@@ -187,11 +196,30 @@ export function HomePage() {
             <Library size={32} className="text-gold-400/60 mx-auto mb-6" />
             <h2 className="font-display text-2xl text-ink-50 mb-4">More Worlds to Come</h2>
             <p className="font-serif text-ink-400 leading-relaxed mb-6">
-              The Vintervale Universe is the first of Martin Wett's literary properties. Future novels, series, and fictional universes will appear here alongside it.
+              The Vintervale Universe is designed to grow beyond a single book — through future chronicles, character stories, lore, artwork and new forms of storytelling.
             </p>
             <button onClick={() => navigate({ name: 'universes' })} className="btn-ghost">
               View All Universes <ArrowRight size={14} />
             </button>
+          </div>
+        </div>
+      </section>
+
+      {/* Enter Vintervale — audience capture architecture */}
+      <section className="section-padding relative border-t border-ink-800/40">
+        <div className="container-wide">
+          <div className="card-surface rounded-sm p-8 sm:p-12 max-w-3xl mx-auto text-center">
+            <Mail size={32} className="text-vintervale-400 mx-auto mb-6" />
+            <p className="eyebrow mb-3">Stay Connected</p>
+            <h2 className="font-display text-3xl sm:text-4xl text-ink-50 mb-5">Enter Vintervale</h2>
+            <p className="font-serif text-ink-300 leading-relaxed max-w-xl mx-auto">
+              The official Vintervale mailing list is being prepared. It will be the direct route for new stories, artwork, character reveals and major universe announcements.
+            </p>
+            <div className="mt-8 flex justify-center">
+              <span className="inline-flex items-center gap-2 px-4 py-2 border border-gold-500/30 bg-gold-500/5 font-sans text-xs uppercase tracking-widest text-gold-300 rounded-sm">
+                <Sparkles size={13} /> Membership opening soon
+              </span>
+            </div>
           </div>
         </div>
       </section>
@@ -246,7 +274,7 @@ function UniverseTile({ icon, title, description, cta, onClick }: { icon: React.
   );
 }
 
-function NewsCardMinimal({ post }: { post: import('@/data/types').NewsPost }) {
+function NewsCardMinimal({ post }: { post: import('@/data/news').VintervaleNewsPost }) {
   return (
     <article className="card-surface card-surface-hover rounded-sm p-6">
       <time className="font-sans text-xs text-ink-500" dateTime={post.date}>
