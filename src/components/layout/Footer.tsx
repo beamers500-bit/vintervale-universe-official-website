@@ -15,12 +15,13 @@ export function Footer() {
                 <circle cx="16" cy="16" r="1.5" fill="#0a0b0f" />
               </svg>
               <div>
-                <p className="font-display text-sm tracking-widest text-ink-100 uppercase">Martin Wett</p>
-                <p className="font-sans text-[10px] tracking-widest text-gold-400/60 uppercase mt-0.5">Author & Creator</p>
+                <p className="font-display text-sm tracking-widest text-ink-100 uppercase">The Vintervale Universe</p>
+                <p className="font-sans text-[10px] tracking-widest text-gold-400/60 uppercase mt-0.5">Created by Martin Wett.</p>
+                <p className="font-sans text-[10px] tracking-widest text-ink-500 uppercase mt-0.5">Published and maintained by Wholebook Inc.</p>
               </div>
             </div>
             <p className="font-serif text-ink-400 text-base leading-relaxed max-w-sm">
-              The official literary home of Martin Wett — author and creator of fictional universes, novels, and stories.
+              The Official Home of the Vintervale Universe — its chronicles, characters, visual canon, world and expanding lore.
             </p>
           </div>
 
@@ -43,13 +44,14 @@ export function Footer() {
               <li><FooterLink onClick={() => navigate({ name: 'news' })}>News & Updates</FooterLink></li>
               <li><FooterLink onClick={() => navigate({ name: 'contact' })}><Mail size={13} /> Contact</FooterLink></li>
               <li><FooterLink onClick={() => navigate({ name: 'shop' })}>Shop</FooterLink></li>
+              <li><a href="https://www.facebook.com/Vintervale" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 font-sans text-sm text-ink-400 transition-colors duration-200 hover:text-vintervale-300">Official Facebook Page</a></li>
             </ul>
           </div>
         </div>
 
         <div className="mt-12 pt-8 border-t border-ink-800/60 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="font-sans text-xs text-ink-500 text-center sm:text-left">
-            Martin Wett — Author & Creator. The official literary home.
+            The Vintervale Universe — Created by Martin Wett.
           </p>
           <p className="font-sans text-xs text-ink-600 text-center sm:text-right">
             Published and maintained by Wholebook Inc.

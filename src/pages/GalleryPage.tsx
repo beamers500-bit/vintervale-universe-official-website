@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Image as ImageIcon } from 'lucide-react';
 import { galleryItems, galleryCategories } from '@/data/gallery';
 import { GalleryTile } from '@/components/content/GalleryTile';
-import { SectionHeading, Ornament, EmptyState, PlaceholderTag } from '@/components/ui/Decorations';
+import { Ornament, EmptyState, PlaceholderTag } from '@/components/ui/Decorations';
 
 export function GalleryPage() {
   const [activeCategory, setActiveCategory] = useState<string>('all');

@@ -117,7 +117,7 @@ export function ContactPage() {
         <div className="container-prose text-center">
           <Ornament className="mb-8" />
           <p className="font-serif text-ink-500 italic text-lg">
-            The Vintervale Universe is published and maintained by Wholebook Inc. For business and rights inquiries, please use the contact form above.
+            For business, press, partnership, adaptation and rights inquiries relating to The Vintervale Universe, please use the contact form above.
           </p>
           <div className="mt-6 flex justify-center">
             <PlaceholderTag label="Direct Contact Details Forthcoming" />

@@ -109,10 +109,10 @@ export function AuthorPage() {
                 )}
               </div>
 
-              {/* Publisher */}
+              {/* Publishing */}
               <div className="mt-10 pt-8 border-t border-ink-800/60">
                 <h2 className="font-display text-lg text-gold-300 mb-4">
-                  Publisher
+                  Publishing
                 </h2>
 
                 <div className="flex items-center gap-3">
@@ -122,10 +122,7 @@ export function AuthorPage() {
                   />
 
                   <p className="font-serif text-ink-300">
-                    Published and maintained by{' '}
-                    <span className="text-ink-100">
-                      Wholebook Inc.
-                    </span>
+                    Official publishing and company information will be updated here as The Vintervale Universe grows.
                   </p>
                 </div>
               </div>

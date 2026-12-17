@@ -17,7 +17,7 @@ export const books: Book[] = [
 
 What begins as an unwelcome lesson in humility grows into a journey far beyond the comforts of palace life — one filled with adventure, magical chaos, danger, friendship and discoveries that will challenge Seraphina's understanding of herself and the world around her.`,
     publicationDate: undefined,
-    publisher: 'Wholebook Inc.',
+    publisher: undefined,
     editions: undefined,
     purchaseLinks: [
       {

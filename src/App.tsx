@@ -16,25 +16,25 @@ import { ContactPage } from '@/pages/ContactPage';
 import { ShopPage } from '@/pages/ShopPage';
 
 const pageTitles: Record<string, string> = {
-  home: 'Martin Wett — Author & Creator',
-  books: 'Books — Martin Wett',
-  book: 'Book — Martin Wett',
-  universes: 'Universes & Series — Martin Wett',
-  universe: 'Universe — Martin Wett',
-  characters: 'Characters — Martin Wett',
-  character: 'Character — Martin Wett',
-  gallery: 'Gallery — Martin Wett',
-  author: 'About the Author — Martin Wett',
-  news: 'News & Updates — Martin Wett',
-  contact: 'Contact — Martin Wett',
-  shop: 'Shop — Martin Wett',
+  home: 'Vintervale — The Official Home of the Vintervale Universe',
+  books: 'Books — The Vintervale Universe',
+  book: 'Book — The Vintervale Universe',
+  universes: 'Universes & Series — The Vintervale Universe',
+  universe: 'Universe — The Vintervale Universe',
+  characters: 'Characters — The Vintervale Universe',
+  character: 'Character — The Vintervale Universe',
+  gallery: 'Gallery — The Vintervale Universe',
+  author: 'Martin Wett — Creator of The Vintervale Universe',
+  news: 'News & Updates — The Vintervale Universe',
+  contact: 'Contact — The Vintervale Universe',
+  shop: 'Vintervale Store',
 };
 
 function App() {
   const route = useRouter();
 
   useEffect(() => {
-    document.title = pageTitles[route.name] ?? 'Martin Wett';
+    document.title = pageTitles[route.name] ?? 'The Vintervale Universe';
   }, [route]);
 
   let page: React.ReactNode;

@@ -144,7 +144,7 @@ export function UniverseDetailPage({ universeId, section }: UniverseDetailPagePr
   );
 }
 
-function OverviewSection({ universe, books, characters, onSectionChange }: {
+function OverviewSection({ books, characters, onSectionChange }: {
   universe: import('@/data/types').Universe;
   books: import('@/data/types').Book[];
   characters: import('@/data/types').Character[];

@@ -1,4 +1,4 @@
-import { Scroll, Users, MapPin, BookOpen } from 'lucide-react';
+import { Scroll, Users } from 'lucide-react';
 import type { LoreEntry } from '@/data/types';
 import { navigate } from '@/router';
 import { PlaceholderTag } from '../ui/Decorations';

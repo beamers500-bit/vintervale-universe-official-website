@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { BookOpen } from 'lucide-react';
-import { books, getPublishedBooks, getForthcomingBooks, getBooksByUniverse } from '@/data/books';
+import { getPublishedBooks, getForthcomingBooks, getBooksByUniverse } from '@/data/books';
 import { universes, getUniverseById } from '@/data/universes';
 import { BookCard } from '@/components/content/BookCard';
 import { SectionHeading, Ornament, EmptyState } from '@/components/ui/Decorations';
