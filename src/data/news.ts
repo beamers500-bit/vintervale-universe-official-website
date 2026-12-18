@@ -32,6 +32,21 @@ export interface VintervaleNewsPost {
 
 export const newsPosts: VintervaleNewsPost[] = [
   {
+    id: 'meet-sir-flopplesworth-the-third',
+    title: 'Meet Sir Flopplesworth the Third',
+    date: '2026-12-18',
+    category: 'Character Spotlight',
+    excerpt: 'Meet Floppy—the intelligent, articulate and unexpectedly formidable rabbit whose arrival changes Princess Seraphina’s carefully ordered world forever.',
+    body: [
+      'Sir Flopplesworth the Third—better known as Floppy—is no ordinary rabbit.',
+      'Intelligent, articulate and unexpectedly formidable, he becomes both companion and challenge to Princess Seraphina Aurelia von Vintervale. His arrival changes her carefully ordered world forever.',
+      'Discover Floppy and the characters shaping the expanding Vintervale Universe.',
+      'The Official Home of the Vintervale Universe. Created by Martin Wett. Published and maintained by Wholebook Inc.',
+    ],
+    image: '/artwork/floppy-portrait.PNG',
+    imageAlt: 'Sir Flopplesworth the Third, known as Floppy, standing in the enchanted Vintervale landscape',
+  },
+  {
     id: 'official-vintervale-facebook-page-live',
     title: 'The Official Vintervale Facebook Page Is Now Live',
     date: '2026-12-15',
