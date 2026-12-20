@@ -3,7 +3,7 @@ import type { AuthorInfo } from './types';
 export const authorInfo: AuthorInfo = {
   name: 'Martin Wett',
   role: 'Creator and Author of the Vintervale Universe',
-  portraitImage: '/artwork/martin-wett-author-portrait.png',
+  portraitImage: '/artwork/martin-wett-creator-artwork.webp',
   biography: `Martin Wett is the author and creator of the Vintervale Universe, a growing world of fantasy built around character, consequence, adventure and the idea that even the proudest among us can benefit from a little humbling.
 
 He is the creator of The Vintervale Chronicles, beginning with The Princess and Sir Flopplesworth the Third, and is developing Vintervale as a wider fictional universe spanning future stories, characters and interconnected works.

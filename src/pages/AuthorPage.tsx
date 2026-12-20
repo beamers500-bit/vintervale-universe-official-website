@@ -33,7 +33,7 @@ export function AuthorPage() {
             {/* Portrait */}
             <div className="lg:col-span-2">
               <div className="sticky top-28">
-                <div className="relative aspect-[2/1] overflow-hidden rounded-sm card-surface">
+                <div className="relative aspect-square overflow-hidden rounded-sm card-surface">
 
                   {authorInfo.portraitImage ? (
                     <img
