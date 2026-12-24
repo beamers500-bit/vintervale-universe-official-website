@@ -28,8 +28,7 @@ export function CharacterCard({ character }: CharacterCardProps) {
               <div className="mx-auto mb-3 w-16 h-16 rounded-full border border-ink-600/40 flex items-center justify-center">
                 <User size={24} className="text-ink-600" />
               </div>
-              <p className="font-sans text-[10px] uppercase tracking-widest text-ink-600">Portrait</p>
-              <p className="font-sans text-[10px] uppercase tracking-widest text-ink-600">Placeholder</p>
+              <p className="font-sans text-xs text-ink-400">Portrait unavailable</p>
             </div>
           </div>
         )}

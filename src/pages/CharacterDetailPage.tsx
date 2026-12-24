@@ -51,8 +51,7 @@ export function CharacterDetailPage({ characterId }: CharacterDetailPageProps) {
                         <div className="mx-auto mb-6 w-32 h-32 rounded-full border border-ink-600/50 flex items-center justify-center bg-ink-800/50">
                           <User size={48} className="text-ink-600" />
                         </div>
-                        <p className="font-sans text-xs uppercase tracking-widest text-ink-600">Character Portrait</p>
-                        <p className="font-sans text-xs uppercase tracking-widest text-ink-600">Placeholder</p>
+                        <p className="font-sans text-xs text-ink-400">Portrait unavailable</p>
                       </div>
                     </div>
                   )}
