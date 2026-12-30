@@ -80,7 +80,6 @@ export function FanSectionPage() {
             <span>Your review</span>
             <textarea name="review" required minLength={10} maxLength={2000} rows={5} className={fieldClass} />
           </label>
-          <p className="text-sm text-ink-300">Reviews are checked before publication.</p>
           <button type="submit" disabled={sending} className="rounded-sm bg-vintervale-400 px-5 py-3 text-ink-950 disabled:opacity-60">
             {sending ? 'Submitting…' : 'Submit review'}
           </button>
