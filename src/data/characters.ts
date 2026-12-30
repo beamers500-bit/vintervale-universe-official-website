@@ -90,7 +90,7 @@ export const characters: Character[] = [
     name: 'Elder Morrakai',
     epithet: 'Elder of the Windcallers',
     universeId: 'universe-vintervale',
-    portraitImage: '/artwork/morrakai-portrait.webp',
+    portraitImage: '/artwork/elder-morrakai-portrait.webp',
     portraitImageAlt: 'Elder Morrakai, Windcaller elder commanding the mountain wind',
     description: 'Elder Morrakai is a formidable Windcaller whose people practise the ancient mountain language known as the Breath. She controls the wind with precise authority and tests those who seek passage through her territory.',
     personality: 'Severe, perceptive, composed, and uncompromising.',
