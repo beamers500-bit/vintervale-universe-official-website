@@ -10,7 +10,7 @@ export const books: Book[] = [
     series: 'The Vintervale Universe',
     seriesOrder: 1,
     status: 'published',
-    coverImage: '/artwork/vintervale-book-1-front-cover.jpg',
+    coverImage: '/artwork/vintervale-book-one-paperback.webp',
     coverImageAlt:
       'Front cover of The Vintervale Chronicles, Book One, featuring Princess Seraphina Aurelia von Vintervale and Sir Flopplesworth the Third',
     synopsis: `The Vintervale Chronicles follows Princess Seraphina Aurelia von Vintervale, a privileged and demanding young royal whose carefully ordered world begins to unravel after the arrival of an extraordinary talking rabbit: Sir Flopplesworth the Third, better known as Floppy.
