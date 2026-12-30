@@ -1,7 +1,1 @@
-{
-  "version": 1,
-  "include": [
-    "/api/fan-reviews"
-  ],
-  "exclude": []
-}
+{"version":1,"include":["/api/fan-reviews"],"exclude":[]}
