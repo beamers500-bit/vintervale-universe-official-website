@@ -19,7 +19,7 @@ export function CharacterCard({ character }: CharacterCardProps) {
           <img
             src={character.portraitImage}
             alt={character.portraitImageAlt || `Portrait of ${character.name}`}
-            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+            className="w-full h-full object-contain"
             loading="lazy"
           />
         ) : (

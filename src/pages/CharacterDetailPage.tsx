@@ -44,7 +44,7 @@ export function CharacterDetailPage({ characterId }: CharacterDetailPageProps) {
               <div className="sticky top-28">
                 <div className="relative aspect-[4/5] overflow-hidden rounded-sm card-surface">
                   {character.portraitImage ? (
-                    <img src={character.portraitImage} alt={character.portraitImageAlt || `Portrait of ${character.name}`} className="w-full h-full object-cover" />
+                    <img src={character.portraitImage} alt={character.portraitImageAlt || `Portrait of ${character.name}`} className="w-full h-full object-contain" />
                   ) : (
                     <div className="w-full h-full flex items-center justify-center bg-gradient-to-b from-ink-800/50 to-ink-900 p-12">
                       <div className="text-center">
