@@ -12,6 +12,7 @@ export type Route =
   | { name: 'author' }
   | { name: 'news' }
   | { name: 'contact' }
+  | { name: 'fan-section' }
   | { name: 'shop' };
 
 export function parseHash(hash: string): Route {
@@ -38,6 +39,8 @@ export function parseHash(hash: string): Route {
       return { name: 'news' };
     case 'contact':
       return { name: 'contact' };
+    case 'fan-section':
+      return { name: 'fan-section' };
     case 'shop':
       return { name: 'shop' };
     default:
@@ -71,6 +74,8 @@ export function routeToHash(route: Route): string {
       return '#/news';
     case 'contact':
       return '#/contact';
+    case 'fan-section':
+      return '#/fan-section';
     case 'shop':
       return '#/shop';
   }
@@ -103,5 +108,6 @@ export const navItems: { label: string; route: Route }[] = [
   { label: 'Gallery', route: { name: 'gallery' } },
   { label: 'About', route: { name: 'author' } },
   { label: 'News', route: { name: 'news' } },
+  { label: 'Fan Section', route: { name: 'fan-section' } },
   { label: 'Contact', route: { name: 'contact' } },
 ];

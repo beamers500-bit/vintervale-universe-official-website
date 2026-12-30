@@ -13,6 +13,7 @@ import { GalleryPage } from '@/pages/GalleryPage';
 import { AuthorPage } from '@/pages/AuthorPage';
 import { NewsPage } from '@/pages/NewsPage';
 import { ContactPage } from '@/pages/ContactPage';
+import { FanSectionPage } from '@/pages/FanSectionPage';
 import { ShopPage } from '@/pages/ShopPage';
 
 const pageTitles: Record<string, string> = {
@@ -26,6 +27,7 @@ const pageTitles: Record<string, string> = {
   gallery: 'Gallery — The Vintervale Universe',
   author: 'Martin Wett — Creator of The Vintervale Universe',
   news: 'News & Updates — The Vintervale Universe',
+  'fan-section': 'Fan Section — The Vintervale Universe',
   contact: 'Contact — The Vintervale Universe',
   shop: 'Vintervale Store',
 };
@@ -68,6 +70,9 @@ function App() {
       break;
     case 'news':
       page = <NewsPage />;
+      break;
+    case 'fan-section':
+      page = <FanSectionPage />;
       break;
     case 'contact':
       page = <ContactPage />;
